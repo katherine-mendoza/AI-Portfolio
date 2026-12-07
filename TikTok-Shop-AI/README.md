@@ -65,3 +65,4 @@ This project allowed me to connect concepts from my Introduction to Artificial I
 ## Project Materials
 
 The final presentation includes supporting research, visual examples, and academic references.
+[View Presentation](./TikTok-Shop-AI/Final-Presentation.pdf)
