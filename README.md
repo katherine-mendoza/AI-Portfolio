@@ -1,11 +1,11 @@
 # Artificial Intelligence Portfolio
 
 **Katherine Mendoza**  
-Management Information Systems | University of Houston
+Management Information Systems | University of Houston | Class of 2026
 
 ## About Me
 
-I am a Management Information Systems student at the University of Houston with interests in artificial intelligence, digital marketing, business analytics, and entrepreneurship. I am particularly interested in how technology can be used to solve business problems, improve decision-making, and create value for businesses and consumers.
+I am a Management Information Systems student at the University of Houston, graduating in December 2026. My interests include artificial intelligence, digital marketing, business analytics, and entrepreneurship. I am particularly interested in leveraging technology to solve real-world business problems, improve decision-making, and create meaningful value for businesses and consumers.
 
 ## Portfolio Overview
 
