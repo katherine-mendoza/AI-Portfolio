@@ -63,4 +63,4 @@ This project also helped me recognize the importance of human judgment when usin
 
 ## Project Materials
 
-Creator Connect AI chatbot demonstration and supporting documentation.
+[Explore Creator Connect AI] (https://poe.com/CreatorConnectAI)
