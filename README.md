@@ -1,48 +1,49 @@
-# AI-Portfolio
-Artificial Intelligence Portfolio
+# Artificial Intelligence Portfolio
 
-Katherine Mendoza
-
+**Katherine Mendoza**  
 Management Information Systems | University of Houston
 
-About Me
+## About Me
 
-I am a Management Information Systems student at the University of Houston with interests in artificial intelligence, business analytics, digital marketing, and entrepreneurship.
+I am a Management Information Systems student at the University of Houston with interests in artificial intelligence, digital marketing, business analytics, and entrepreneurship. I am particularly interested in how technology can be used to solve business problems, improve decision-making, and create value for businesses and consumers.
 
-I am particularly interested in how emerging technologies can be applied to solve business problems, improve decision-making, and create value for businesses and consumers.
+## Portfolio Overview
 
-About This Portfolio
+This portfolio showcases projects completed during my Introduction to Artificial Intelligence course. These projects reflect my understanding of AI concepts, critical thinking abilities, and the practical applications of AI in business.
 
-This portfolio showcases projects completed throughout my Introduction to Artificial Intelligence course. These projects demonstrate my understanding of AI concepts, critical thinking abilities, and the practical applications of artificial intelligence in business.
+## Featured Projects
 
-Featured Projects
+### 01. TikTok Made Me Buy It: The AI Behind Our Shopping Habits
 
-01. TikTok Made Me Buy It: The AI Behind Our Shopping Habits
+A research-based project exploring how TikTok Shop uses AI-powered recommendation systems to personalize product discovery, influence consumer behavior, and create business opportunities.
 
-A research-based analysis of how TikTok Shop uses AI-powered recommendation systems to personalize product discovery, influence consumer behavior, and create business opportunities.
+**Key concepts:**
+- Machine learning and recommendation systems
+- Consumer behavior and social commerce
+- Business performance measurement
+- AI ethics and algorithmic bias
 
-02. Creator Connect AI
+### 02. Creator Connect AI
 
 An AI-powered chatbot designed to help content creators evaluate brand partnership opportunities, understand compensation and usage rights, and communicate professionally with brands.
 
-Skills and Knowledge
+**Key concepts:**
+- Generative AI and prompt engineering
+- Chatbot design
+- Business problem-solving
+- Responsible AI and data privacy
 
-Artificial intelligence and machine learning fundamentals
+## Skills and Knowledge Gained
 
-Business problem-solving
+- Artificial intelligence and machine learning fundamentals
+- Prompt engineering
+- Business analysis and problem-solving
+- Research and critical thinking
+- AI ethics and responsible implementation
+- Application of AI to real-world business challenges
 
-Prompt engineering
+## Course Information
 
-AI chatbot development
-
-Recommendation systems
-
-Critical thinking and research
-
-Responsible AI and ethical considerations
-
-Course Information
-
-MIS 4397 — Introduction to Artificial Intelligence
-University of Houston, C. T. Bauer College of Business
-Fall 2026
+**Course:** MIS 4397 - Introduction to Artificial Intelligence  
+**Institution:** University of Houston, C. T. Bauer College of Business  
+**Semester:** Fall 2026
