@@ -37,7 +37,7 @@ An AI-powered chatbot designed to help content creators evaluate brand partnersh
 - Business problem-solving
 - Responsible AI and data privacy
 
-[View Project →](./Creator-Connect-AI)
+[View Project →](./Creator-Connect-AI) | [Explore Chatbot](https://poe.com/CreatorConnectAI)
 
 ---
 
