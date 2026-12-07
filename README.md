@@ -13,7 +13,7 @@ This portfolio showcases projects completed during my Introduction to Artificial
 
 ## Featured Projects
 
-### 01. TikTok Made Me Buy It: The AI Behind Our Shopping Habits
+### 01. [TikTok Made Me Buy It: The AI Behind Our Shopping Habits](./TikTok-Shop-AI)
 
 A research-based project exploring how TikTok Shop uses AI-powered recommendation systems to personalize product discovery, influence consumer behavior, and create business opportunities.
 
@@ -23,7 +23,11 @@ A research-based project exploring how TikTok Shop uses AI-powered recommendatio
 - Business performance measurement
 - AI ethics and algorithmic bias
 
-### 02. Creator Connect AI
+[View Project →](./TikTok-Shop-AI)
+
+---
+
+### 02. [Creator Connect AI](./Creator-Connect-AI)
 
 An AI-powered chatbot designed to help content creators evaluate brand partnership opportunities, understand compensation and usage rights, and communicate professionally with brands.
 
@@ -32,6 +36,10 @@ An AI-powered chatbot designed to help content creators evaluate brand partnersh
 - Chatbot design
 - Business problem-solving
 - Responsible AI and data privacy
+
+[View Project →](./Creator-Connect-AI)
+
+---
 
 ## Skills and Knowledge Gained
 
