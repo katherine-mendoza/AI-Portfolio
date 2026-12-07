@@ -23,7 +23,7 @@ A research-based project exploring how TikTok Shop uses AI-powered recommendatio
 - Business performance measurement
 - AI ethics and algorithmic bias
 
-[View Project →](./TikTok-Shop-AI)
+[View Project →](./TikTok-Shop-AI) | [View Presentation](./TikTok-Shop-AI/Final-Presentation.pdf)
 
 ---
 
