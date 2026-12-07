@@ -61,8 +61,3 @@ This project allowed me to connect concepts from my Introduction to Artificial I
 - Consumer behavior analysis
 - Performance measurement
 - Responsible AI and ethical reasoning
-
-## Project Materials
-
-The final presentation includes supporting research, visual examples, and academic references.
-[View Presentation](./TikTok-Shop-AI/Final-Presentation.pdf)
